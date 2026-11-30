@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="OAuth-v10a-1" version="SHA-512:900e2dd320703f5563f9b0c5b145d448c1b74d8d7eaf56c580b4ba6b9100d3116534144a455fa001d966d48fabec4152b87066b0d5c9c5d947ff4208957484dd"/>
+        <VersionInfo resourceName="Quota-1" version="SHA-512:7b894346537e35bf783e4001d8aa29b0412d9dbadf7232f6d4fab717945391c1e0240bb9960ef3de68a310d9b26d2807a938ab1cfdb3b9ed5f98772013d307bd"/>
+        <VersionInfo resourceName="Spike-Arrest-1" version="SHA-512:96149adcfa56093f5d1cb2bf3c372f870db1dfa416cadb23cb551331227ab4a13fe43a04f93e4810fd80b0bef3555e8097438f675c5d3e41cde930ad084c9ef1"/>
+        <VersionInfo resourceName="verify-api-key" version="SHA-512:f50bda3fb8004531dbaf802e042ee6575c40cec7a979962b81ec38c7de9f78de308e704faa3afa45d17fde1126c1f057a062b64f687c073478c70f0241e155e5"/>
+    </Policies>
+    <ProxyEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:d9467dc387fcaff36b2fe47409f841568b24a1dec62c6b4a8d9547cf2170c1b13575a760bd2c684e26e726adf60d8281f56a02c1eadb7b2291a9d431ba31225a"/>
+    </ProxyEndpoints>
+    <Resources/>
+    <SharedFlows/>
+    <TargetEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:dc4b1d2ebaf29594feea7d2e546f4c6e09d02e265baabf358e0e606657bde8f7b8f79b05c066431a178435f57c869c791a5eca3743a23393501630e431dbe5c0"/>
+    </TargetEndpoints>
+</Manifest>
